@@ -134,7 +134,7 @@ JARVIS_Full_Autonomous/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/prajapatishubham336/JARVIS-Full-Autonomous-AI-Assistant.git
 ```
 
 ### 2. Open Project Directory
