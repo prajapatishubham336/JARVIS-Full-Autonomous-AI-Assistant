@@ -13,6 +13,8 @@
 </p>
 
 ---
+<img width="1349" height="639" alt="image" src="https://github.com/user-attachments/assets/6eda1cd8-a70c-4611-a246-d1e4125350ee" />
+---
 
 ## 📌 About The Project
 
