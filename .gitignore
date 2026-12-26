@@ -1,0 +1,9 @@
+.env
+credentials.json
+data/gmail_token.json
+data/uploads/*
+data/logs/*
+__pycache__/
+*.py[cod]
+.venv/
+venv/

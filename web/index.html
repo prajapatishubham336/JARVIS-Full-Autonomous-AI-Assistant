@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JARVIS — Autonomous Command Center</title>
+  <link rel="stylesheet" href="/assets/styles.css?v=2">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-orb">J</div>
+      <div><b>JARVIS</b><small>AI COMMAND CENTER</small></div>
+    </div>
+    <div class="side-label">WORKSPACE</div>
+    <nav>
+      <a class="nav active" href="#command"><span>⌂</span> Command Center</a>
+      <a class="nav" href="#agents"><span>◇</span> AI Agents</a>
+      <a class="nav" href="#tasks"><span>▤</span> Tasks &amp; Missions</a>
+      <a class="nav" href="#memory"><span>◉</span> Memory</a>
+      <a class="nav" href="#knowledge"><span>▧</span> Knowledge Base</a>
+      <a class="nav" href="#tools"><span>⌘</span> Tools &amp; Skills</a>
+      <a class="nav" href="#email"><span>✉</span> Email</a>
+    </nav>
+    <div class="side-label">SYSTEM</div>
+    <nav>
+      <a class="nav" href="#activity"><span>◷</span> Activity Logs</a>
+      <a class="nav" href="#settings"><span>⚙</span> Settings</a>
+    </nav>
+    <div class="sidebar-bottom">
+      <span class="pulse"></span>
+      <div><b>LOCAL SYSTEM</b><small id="sideStatus">Connecting...</small></div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="mobile-menu" id="menuBtn" type="button" aria-label="Open navigation">☰</button>
+      <div class="top-heading">
+        <small>PERSONAL AI OPERATING SYSTEM</small>
+        <h1>Command Center</h1>
+      </div>
+      <div class="top-right">
+        <span class="status-pill"><i></i><span id="systemStatus">Checking system</span></span>
+        <div class="avatar">S</div>
+      </div>
+    </header>
+
+    <section class="content" id="command">
+      <div class="welcome">
+        <div>
+          <div class="eyebrow">AUTONOMOUS INTELLIGENCE</div>
+          <h2>Good day. I'm <em>JARVIS.</em></h2>
+          <p>Speak naturally. I'll understand your command, plan the task and coordinate agents.</p>
+        </div>
+        <div class="core"><div class="core-ring"><div class="core-center">J</div></div><span>AI CORE · READY</span></div>
+      </div>
+
+      <div class="stats">
+        <article class="stat"><small>ACTIVE AGENTS</small><strong id="agentCount">—</strong><span>Registered modules</span></article>
+        <article class="stat"><small>RECENT TASKS</small><strong id="taskCount">—</strong><span>Persisted task history</span></article>
+        <article class="stat"><small>LLM PROVIDER</small><strong class="stat-word" id="provider">Groq</strong><span id="modelName">Checking model</span></article>
+        <article class="stat"><small>RUNTIME</small><strong class="stat-word">LOCAL</strong><span>127.0.0.1 · Private workspace</span></article>
+      </div>
+
+      <div class="workspace-grid">
+        <section class="panel command-panel">
+          <div class="panel-head"><div><small>VOICE INTERACTION</small><h3>Talk to JARVIS</h3></div><span class="live-dot">LIVE</span></div>
+          <div class="chat-window" id="chatWindow">
+            <div class="assistant-message"><div class="message-avatar">J</div><div><b>JARVIS</b><p>I'm ready. Press START JARVIS and speak your command.</p></div></div>
+          </div>
+
+          <div class="voice-console" id="voiceConsole" data-state="stopped">
+            <div class="voice-orb" id="voiceOrb" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" role="img" aria-label="Microphone"><rect x="9" y="2.5" width="6" height="12" rx="3"></rect><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3.5M8.5 21.5h7"></path></svg>
+            </div>
+            <div class="voice-information">
+              <strong id="voiceStatus">JARVIS is stopped</strong>
+              <small id="voiceHint">Press START JARVIS to activate the microphone.</small>
+            </div>
+            <span class="listening-indicator" id="listeningIndicator" aria-label="Listening animation"><i></i><i></i><i></i><i></i><i></i></span>
+          </div>
+
+          <div class="transcript" id="transcript">Press START JARVIS to begin.</div>
+          <div class="composer voice-composer">
+            <div class="composer-actions">
+              <div class="voice-state"><span class="pulse"></span><span id="voiceMode">STOPPED</span></div>
+              <button type="button" class="icon-btn voice-toggle-btn" id="stopBtn" data-state="stopped" aria-label="Start JARVIS">▶ START JARVIS</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel agent-panel" id="agents">
+          <div class="panel-head"><div><small>ORCHESTRATION</small><h3>Agent Network</h3></div><span class="count" id="agentCountBadge">0</span></div>
+          <div id="agentList" class="agent-list"><p class="muted">Loading agents...</p></div>
+        </section>
+        <section class="panel activity-panel" id="activity">
+          <div class="panel-head"><div><small>REAL-TIME TRACE</small><h3>Live Intelligence Feed</h3></div><span class="live-dot">STREAM</span></div>
+          <div id="activityFeed" class="activity-feed"><p class="muted">Agent and tool activity will appear here.</p></div>
+        </section>
+        <section class="panel task-panel" id="tasks">
+          <div class="panel-head"><div><small>EXECUTION HISTORY</small><h3>Recent Missions</h3></div><button class="text-btn" id="refreshTasks" type="button">Refresh</button></div>
+          <div id="taskList" class="task-list"><p class="muted">Loading tasks...</p></div>
+        </section>
+      </div>
+      <div class="footer-note"><span class="pulse"></span>JARVIS runs locally. Sensitive actions require explicit approval.</div>
+    </section>
+  </main>
+</div>
+<script src="/assets/app.js?v=4" defer></script>
+</body>
+</html>
