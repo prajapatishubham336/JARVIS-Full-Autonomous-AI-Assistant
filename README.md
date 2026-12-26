@@ -1,8 +1,6 @@
 # 🤖 JARVIS – Full Autonomous AI Assistant
 
-<p align="center">
-  <strong>An Advanced AI Assistant with Multi-Agent Architecture, LLM Integration, Memory, Research, Browser Automation and Web Interface.</strong>
-</p>
+An advanced Python-based AI Assistant built with a modular multi-agent architecture, LLM integration, memory management, research, browser automation, coding assistance, email integration, data analysis, and a modern web interface.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.10+-blue?logo=python" />
@@ -13,99 +11,70 @@
 </p>
 
 ---
-<img width="1349" height="639" alt="image" src="https://github.com/user-attachments/assets/6eda1cd8-a70c-4611-a246-d1e4125350ee" />
+## 🌐 Live Demo
+
+**Live Website:** (https://jarvis-full-autonomous-ai-assistant.onrender.com/)
+**GitHub Repository:** [JARVIS – Full Autonomous AI Assistant](https://github.com/prajapatishubham336/JARVIS-Full-Autonomous-AI-Assistant)
+
 ---
 
-## 📌 About The Project
+<img width="1349" height="639" alt="image" src="https://github.com/user-attachments/assets/6eda1cd8-a70c-4611-a246-d1e4125350ee" />
 
-**JARVIS – Full Autonomous AI Assistant** is an AI assistant project designed around a modular multi-agent architecture.
+---
 
-The project contains dedicated agents for browser operations, coding, data analysis, email, file management, memory, personal assistance, research, verification and writing.
+## 🚀 Project Overview
 
-It also includes an orchestration layer, LLM and database services, a web application and a dedicated frontend.
+JARVIS is a Python-based AI assistant designed around specialized agent modules and a central orchestrator.
 
-The goal is to build an intelligent AI assistant capable of handling different types of tasks through specialized agents and a centralized orchestration system.
+The project includes a web interface, AI service integrations, database management, and separate modules for different assistant tasks.
+
+---
 
 ## ✨ Project Modules
 
-### 🧠 Multi-Agent System
+- **Multi-Agent Architecture:** Separate modules for specialized AI tasks.
+- **LLM Integration:** Groq API integration.
+- **Research Agent:** Research-related task module.
+- **Browser Agent:** Browser-related automation module.
+- **Coding Agent:** Coding assistance module.
+- **Data Analysis Agent:** Data analysis module.
+- **Memory Agent:** Memory management module.
+- **Email Agent:** Gmail integration module.
+- **Writing Agent:** Writing-related task module.
+- **Verification Agent:** Output verification module.
+- **Web Interface:** Browser-based JARVIS interface.
 
-The project includes the following specialized agent modules:
+*Note: The modules listed above describe the project architecture; individual capabilities depend on their implementation and configuration.*
 
-- **Base Agent** – Common agent foundation.
-- **Browser Agent** – Browser-related operations.
-- **Coding Agent** – Coding-related tasks.
-- **Data Analysis Agent** – Data analysis tasks.
-- **Email Agent** – Email-related operations.
-- **File Agent** – File management tasks.
-- **Memory Agent** – Memory-related functionality.
-- **Personal Agent** – Personal assistance.
-- **Research Agent** – Research-related tasks.
-- **Verification Agent** – Verification tasks.
-- **Writing Agent** – Writing and content generation.
+---
 
-### ⚙️ Core Architecture
+## 🛠️ Technology Stack
 
-- Centralized agent orchestration.
-- Modular application configuration.
-- Shared application models.
-- Separate service layer.
-
-### 🔌 Services
-
-- LLM service.
-- Database service.
-- Gmail service.
-
-### 🌐 Web Interface
-
-The project includes a separate web interface built with:
-
+- Python
+- FastAPI / Uvicorn
+- Groq API
+- SQLite
 - HTML
 - CSS
 - JavaScript
-
-### 💾 Data Management
-
-- SQLite database.
-- Logs directory.
-- Memory directory.
-- Uploads directory.
+- Docker
+- Render Cloud Deployment
+- Gmail OAuth Integration (optional)
 
 ---
 
 ## 📁 Project Structure
 
-The following structure is based on the actual project directory.
-
 ```text
 JARVIS_Full_Autonomous/
-│
-├── .env
-├── .env.example
-├── .gitignore
-├── LICENSE
-├── README.md
-├── requirements.txt
-├── run.py
 │
 ├── data/
 │   ├── jarvis.db
 │   ├── logs/
-│   │   └── .gitkeep
-│   │
 │   ├── memory/
-│   │   └── .gitkeep
-│   │
 │   └── uploads/
-│       └── .gitkeep
 │
 ├── jarvis/
-│   ├── config.py
-│   ├── models.py
-│   ├── webapp.py
-│   ├── __init__.py
-│   │
 │   ├── agents/
 │   │   ├── base.py
 │   │   ├── browser.py
@@ -117,158 +86,195 @@ JARVIS_Full_Autonomous/
 │   │   ├── personal.py
 │   │   ├── research.py
 │   │   ├── verification.py
-│   │   ├── writing.py
-│   │   └── __init__.py
+│   │   └── writing.py
 │   │
 │   ├── core/
-│   │   ├── orchestrator.py
-│   │   └── __init__.py
+│   │   └── orchestrator.py
 │   │
-│   └── services/
-│       ├── database.py
-│       ├── gmail.py
-│       ├── llm.py
-│       └── __init__.py
+│   ├── services/
+│   │   ├── database.py
+│   │   ├── gmail.py
+│   │   └── llm.py
+│   │
+│   ├── config.py
+│   ├── models.py
+│   ├── webapp.py
+│   └── __init__.py
 │
 ├── tests/
 │   └── test_core.py
 │
-└── web/
-    ├── app.js
-    ├── index.html
-    └── styles.css
+├── web/
+│   ├── app.js
+│   ├── index.html
+│   └── styles.css
+│
+├── .env.example
+├── .gitignore
+├── Dockerfile
+├── .dockerignore
+├── requirements.txt
+├── run.py
+├── LICENSE
+└── README.md
 ```
 
 ---
 
-## 🛠️ Technology Stack
-
-| Technology | Purpose |
-|---|---|
-| Python | Backend development |
-| LLM Integration | AI-powered responses |
-| SQLite | Database |
-| HTML | Web structure |
-| CSS | Web styling |
-| JavaScript | Frontend interactions |
-| Gmail Service | Email integration |
-| Pytest / Tests | Application testing |
-
----
-
-## 🚀 Installation & Setup
+## ⚙️ Installation and Setup
 
 ### 1. Clone Repository
 
 ```bash
 git clone https://github.com/prajapatishubham336/JARVIS-Full-Autonomous-AI-Assistant.git
+
+cd JARVIS-Full-Autonomous-AI-Assistant
 ```
 
-### 2. Open Project Directory
-
-```bash
-cd JARVIS-Full-Autonomous
-```
-
-### 3. Create Virtual Environment
+### 2. Create Virtual Environment
 
 ```bash
 python -m venv venv
 ```
 
-Activate environment on Windows:
+Activate on Windows:
 
 ```powershell
 venv\Scripts\activate
 ```
 
-### 4. Install Dependencies
+### 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 5. Configure Environment Variables
+### 4. Configure Environment Variables
 
-Create your `.env` file using the example:
+Create your `.env` file:
 
 ```powershell
 Copy-Item .env.example .env
 ```
 
-Add the required API keys and configuration values according to `.env.example`.
+Add your Groq API key:
 
-**Important:** Never upload your actual `.env` file or API credentials to GitHub.
+```env
+GROQ_API_KEY=your_groq_api_key
+GROQ_MODEL=openai/gpt-oss-120b
 
-### 6. Run JARVIS
+GMAIL_CREDENTIALS_FILE=credentials.json
+GMAIL_TOKEN_FILE=data/gmail_token.json
+
+HOST=127.0.0.1
+PORT=8010
+
+SEARCH_MAX_RESULTS=6
+MAX_UPLOAD_MB=20
+```
+
+Get your API key from:
+
+https://console.groq.com/keys
+
+Gmail OAuth configuration is optional.
+
+---
+
+### 5. Run JARVIS Locally
 
 ```bash
 python run.py
 ```
 
+Open the application in your browser using the local server address and port shown in the terminal.
+
+## 🐳 Docker Deployment
+
+Build the Docker image:
+
+```bash
+docker build -t jarvis-ai .
+```
+
+Run the container:
+
+```bash
+docker run --name jarvis-container -p 10000:10000 -e PORT=10000 --env-file .env jarvis-ai
+```
+
+Open:
+
+http://localhost:10000
+
 ---
+
+## ☁️ Render Cloud Deployment
+
+JARVIS is deployed using Docker on Render.
+
+**Live Application:**
+
+https://jarvis-full-autonomous-ai-assistant.onrender.com/
+
+Deployment configuration:
+
+- Platform: Render
+- Runtime: Docker
+- Repository: GitHub
+- Branch: main
+- Dockerfile: `./Dockerfile`
+- Server: Uvicorn
+- Host: `0.0.0.0`
+- Port: Render-provided `PORT` environment variable
+
+Required environment variable:
+
+```env
+GROQ_API_KEY=your_groq_api_key
+GROQ_MODEL=openai/gpt-oss-120b
+```
+
+Configure optional Gmail credentials separately through secure deployment configuration.
+
+## 🔐 Security Notes
+
+- Never upload `.env` files or API keys to GitHub.
+- Keep Gmail OAuth credentials private.
+- Use secure environment variables for production secrets.
+- Configure persistent storage for SQLite database and uploaded files before relying on production data.
 
 ## 🧪 Testing
 
-Run the project tests using:
+Run the project's tests using:
 
 ```bash
 pytest tests/
 ```
 
----
+## 📌 Future Improvements
 
-## 📂 Important Files
-
-| File | Description |
-|---|---|
-| `run.py` | Main application launcher |
-| `jarvis/config.py` | Application configuration |
-| `jarvis/models.py` | Application data models |
-| `jarvis/webapp.py` | Web application module |
-| `jarvis/core/orchestrator.py` | Agent orchestration |
-| `jarvis/services/llm.py` | LLM service |
-| `jarvis/services/database.py` | Database service |
-| `jarvis/services/gmail.py` | Gmail service |
-| `web/index.html` | Web interface |
-| `web/styles.css` | Interface styling |
-| `web/app.js` | Frontend JavaScript |
-| `requirements.txt` | Python dependencies |
-
----
-
-## 🔐 Security
-
-- Keep API keys and credentials inside `.env`.
-- Never commit private credentials.
-- Protect database and user information.
-- Use `.gitignore` to exclude local and generated files.
-
----
-
-## 🔮 Future Development
-
-Potential areas for further development:
-
-- Advanced voice interaction.
-- Improved long-term memory.
-- More autonomous multi-agent workflows.
-- Advanced browser and computer automation.
-- Expanded research capabilities.
-- Better task planning and verification.
-- Improved web dashboard.
-
----
+- Production-grade persistent database.
+- Improved authentication and user management.
+- More specialized AI agents.
+- Reliable background task execution.
+- Enhanced voice interaction.
+- Monitoring and logging.
+- Production security and scalability.
 
 ## 👨‍💻 Author
 
 **Shubham Prajapati**
 
-AI / ML & Python Developer
+AI & ML Engineer
 
-GitHub: [@prajapatishubham336](https://github.com/prajapatishubham336)
+GitHub: https://github.com/prajapatishubham336
 
-Project Repository: [JARVIS – Full Autonomous AI Assistant](https://github.com/prajapatishubham336/JARVIS-Full-Autonomous-AI-Assistant)
+---
+
+⭐ If you find this project interesting, consider giving it a star on GitHub!
+
+**JARVIS – Building the Future of Autonomous AI Assistants.** 🤖
 
 ---
 
