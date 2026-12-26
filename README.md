@@ -1,137 +1,162 @@
- <div align="center">
+# 🤖 JARVIS – Full Autonomous AI Assistant
 
-# 🤖 JARVIS — Full Autonomous AI Assistant
+<p align="center">
+  <strong>An Advanced AI Assistant with Multi-Agent Architecture, LLM Integration, Memory, Research, Browser Automation and Web Interface.</strong>
+</p>
 
-### Your Personal AI Command Center
-
-**An AI-powered personal assistant designed for intelligent conversations, voice interaction, agent-based workflows, and task automation.**
-
-![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-LLM%20Provider-F55036?style=for-the-badge)
-![AI Agents](https://img.shields.io/badge/AI-Agent%20System-7C3AED?style=for-the-badge)
-![JavaScript](https://img.shields.io/badge/JavaScript-Frontend-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Status](https://img.shields.io/badge/Project-Active%20Development-success?style=for-the-badge)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10+-blue?logo=python" />
+  <img src="https://img.shields.io/badge/AI-Multi--Agent-purple" />
+  <img src="https://img.shields.io/badge/LLM-Integrated-green" />
+  <img src="https://img.shields.io/badge/Interface-Web-orange" />
+  <img src="https://img.shields.io/badge/Status-Development-yellow" />
+</p>
 
 ---
 
-## 📌 Professional Overview
+## 📌 About The Project
 
-**JARVIS (Just A Rather Very Intelligent System)** is a personal AI assistant project designed to bring multiple AI capabilities together in one intelligent workspace.
+**JARVIS – Full Autonomous AI Assistant** is an AI assistant project designed around a modular multi-agent architecture.
 
-It provides a modern dashboard where users can interact with an AI assistant using text and voice. The system uses a FastAPI backend and Groq-powered language model integration to process user requests and generate intelligent responses.
+The project contains dedicated agents for browser operations, coding, data analysis, email, file management, memory, personal assistance, research, verification and writing.
 
-JARVIS is being developed with an agent-oriented architecture, with the goal of supporting research, task planning, memory, knowledge management, file handling, and automation workflows.
+It also includes an orchestration layer, LLM and database services, a web application and a dedicated frontend.
 
-The long-term vision is to build a full autonomous AI assistant capable of understanding user instructions, planning tasks, coordinating specialized agents, and executing approved actions.
+The goal is to build an intelligent AI assistant capable of handling different types of tasks through specialized agents and a centralized orchestration system.
 
-## ✨ Key Features
+## ✨ Project Modules
 
-- **AI-Powered Conversations** — Interact with an LLM through a conversational interface.
-- **Voice Assistant** — Speak commands and receive spoken responses.
-- **Start / Stop Voice Control** — Manually activate or stop voice interaction.
-- **Modern AI Dashboard** — Centralized command center for assistant interaction.
-- **AI Agent Workspace** — Agent-oriented structure for specialized tasks.
-- **Task & Mission Workspace** — Dashboard area for task management.
-- **Memory Workspace** — Foundation for persistent assistant memory.
-- **Knowledge Base** — Workspace for knowledge and reference materials.
-- **Tools & Skills** — Extensible area for assistant capabilities.
-- **Activity Logs** — Dashboard area for system activity.
-- **Local Execution** — Run the application in a local development environment.
+### 🧠 Multi-Agent System
 
-> Note: Some dashboard modules represent the planned architecture or ongoing development. Their presence in the interface does not mean every feature is fully implemented.
+The project includes the following specialized agent modules:
 
-## 🖥️ Dashboard Preview
+- **Base Agent** – Common agent foundation.
+- **Browser Agent** – Browser-related operations.
+- **Coding Agent** – Coding-related tasks.
+- **Data Analysis Agent** – Data analysis tasks.
+- **Email Agent** – Email-related operations.
+- **File Agent** – File management tasks.
+- **Memory Agent** – Memory-related functionality.
+- **Personal Agent** – Personal assistance.
+- **Research Agent** – Research-related tasks.
+- **Verification Agent** – Verification tasks.
+- **Writing Agent** – Writing and content generation.
 
-The JARVIS dashboard is designed as a personal AI command center with a modern dark interface.
+### ⚙️ Core Architecture
 
-### Main Dashboard
+- Centralized agent orchestration.
+- Modular application configuration.
+- Shared application models.
+- Separate service layer.
 
-- AI command center
-- Voice interaction console
-- Agent network
-- Recent tasks
-- LLM provider information
-- Runtime and system status
+### 🔌 Services
 
-### Workspace Modules
+- LLM service.
+- Database service.
+- Gmail service.
 
-| Module | Description |
-|---|---|
-| Command Center | Main AI assistant dashboard |
-| AI Agents | Specialized agent workspace |
-| Tasks & Missions | Task management workspace |
-| Memory | Memory management workspace |
-| Knowledge Base | Knowledge and reference workspace |
-| Tools & Skills | Tools and capabilities |
-| Email | Email workspace |
-| Activity Logs | Application activity |
-| Settings | Application configuration |
+### 🌐 Web Interface
+
+The project includes a separate web interface built with:
+
+- HTML
+- CSS
+- JavaScript
+
+### 💾 Data Management
+
+- SQLite database.
+- Logs directory.
+- Memory directory.
+- Uploads directory.
+
+---
+
+## 📁 Project Structure
+
+The following structure is based on the actual project directory.
+
+```text
+JARVIS_Full_Autonomous/
+│
+├── .env
+├── .env.example
+├── .gitignore
+├── LICENSE
+├── README.md
+├── requirements.txt
+├── run.py
+│
+├── data/
+│   ├── jarvis.db
+│   ├── logs/
+│   │   └── .gitkeep
+│   │
+│   ├── memory/
+│   │   └── .gitkeep
+│   │
+│   └── uploads/
+│       └── .gitkeep
+│
+├── jarvis/
+│   ├── config.py
+│   ├── models.py
+│   ├── webapp.py
+│   ├── __init__.py
+│   │
+│   ├── agents/
+│   │   ├── base.py
+│   │   ├── browser.py
+│   │   ├── coding.py
+│   │   ├── data_analysis.py
+│   │   ├── email.py
+│   │   ├── file_agent.py
+│   │   ├── memory.py
+│   │   ├── personal.py
+│   │   ├── research.py
+│   │   ├── verification.py
+│   │   ├── writing.py
+│   │   └── __init__.py
+│   │
+│   ├── core/
+│   │   ├── orchestrator.py
+│   │   └── __init__.py
+│   │
+│   └── services/
+│       ├── database.py
+│       ├── gmail.py
+│       ├── llm.py
+│       └── __init__.py
+│
+├── tests/
+│   └── test_core.py
+│
+└── web/
+    ├── app.js
+    ├── index.html
+    └── styles.css
+```
+
+---
 
 ## 🛠️ Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| Python 3.11 | Core programming language |
-| FastAPI | Backend API framework |
-| Uvicorn | ASGI server |
-| Groq API | LLM inference provider |
-| HTML5 | Dashboard structure |
-| CSS3 | Dashboard styling |
+| Python | Backend development |
+| LLM Integration | AI-powered responses |
+| SQLite | Database |
+| HTML | Web structure |
+| CSS | Web styling |
 | JavaScript | Frontend interactions |
-| Web Speech API | Browser-based voice input and output |
+| Gmail Service | Email integration |
+| Pytest / Tests | Application testing |
 
-## 🏗️ System Architecture
+---
 
-```text
-                  USER
-                   |
-                   ▼
-          JARVIS WEB DASHBOARD
-          HTML + CSS + JavaScript
-                   |
-          Text / Voice Interaction
-                   |
-                   ▼
-             FASTAPI BACKEND
-                   |
-          Assistant Processing
-                   |
-                   ▼
-             GROQ LLM API
-                   |
-                   ▼
-          AI GENERATED RESPONSE
-                   |
-                   ▼
-          DASHBOARD / VOICE OUTPUT
-```
+## 🚀 Installation & Setup
 
-## 📂 Project Structure
-
-```text
-JARVIS_Full_Autonomous/
-│
-├── web/
-│   ├── index.html
-│   ├── styles.css
-│   └── app.js
-│
-├── backend / application modules
-│
-├── configuration files
-├── requirements.txt
-├── run.py
-└── README.md
-```
-
-*The structure above shows the main project areas. Update it as additional modules and files are added to the repository.*
-
-## ⚙️ Installation & Setup
-
-### 1. Clone the Repository
+### 1. Clone Repository
 
 ```bash
 git clone https://github.com/prajapatishubham336/JARVIS-Full-Autonomous-AI-Assistant.git
@@ -140,130 +165,96 @@ git clone https://github.com/prajapatishubham336/JARVIS-Full-Autonomous-AI-Assis
 ### 2. Open Project Directory
 
 ```bash
-cd JARVIS_Full_Autonomous
+cd JARVIS-Full-Autonomous
 ```
 
-### 3. Create a Conda Environment
+### 3. Create Virtual Environment
 
 ```bash
-conda create -n llmapp python=3.11 -y
+python -m venv venv
 ```
 
-### 4. Activate Environment
+Activate environment on Windows:
 
-```bash
-conda activate llmapp
+```powershell
+venv\Scripts\activate
 ```
 
-### 5. Install Dependencies
+### 4. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 6. Configure Environment Variables
+### 5. Configure Environment Variables
 
-Create a `.env` file in the project root directory.
+Create your `.env` file using the example:
 
-```env
-GROQ_API_KEY=your_groq_api_key
-GROQ_MODEL=openai/gpt-oss-120b
+```powershell
+Copy-Item .env.example .env
 ```
 
-Replace the example API key with your own Groq API key.
+Add the required API keys and configuration values according to `.env.example`.
 
-**Security:** Never upload your `.env` file or API keys to GitHub.
+**Important:** Never upload your actual `.env` file or API credentials to GitHub.
 
-### 7. Run the Application
-
-Start the application using the startup command configured in your project entry point.
-
-For example, if your application exposes an ASGI app as `app` in `main.py`:
+### 6. Run JARVIS
 
 ```bash
-uvicorn main:app --host 127.0.0.1 --port 8010 --reload
+python run.py
 ```
 
-Open the local dashboard:
+---
 
-```text
-http://127.0.0.1:8010
+## 🧪 Testing
+
+Run the project tests using:
+
+```bash
+pytest tests/
 ```
 
-*Adjust the startup command if your local project uses a different entry point.*
+---
 
-## 🎙️ Voice Interaction
+## 📂 Important Files
 
-1. Open the JARVIS dashboard.
-2. Allow microphone permission in your browser.
-3. Click **START JARVIS**.
-4. Speak your command.
-5. JARVIS processes the request and displays the response.
-6. Use **STOP JARVIS** to stop voice interaction.
-
-Voice functionality depends on browser support, microphone permissions, and device configuration.
-
-## 🔐 Environment Configuration
-
-| Variable | Description |
+| File | Description |
 |---|---|
-| `GROQ_API_KEY` | Groq API authentication key |
-| `GROQ_MODEL` | Language model identifier |
+| `run.py` | Main application launcher |
+| `jarvis/config.py` | Application configuration |
+| `jarvis/models.py` | Application data models |
+| `jarvis/webapp.py` | Web application module |
+| `jarvis/core/orchestrator.py` | Agent orchestration |
+| `jarvis/services/llm.py` | LLM service |
+| `jarvis/services/database.py` | Database service |
+| `jarvis/services/gmail.py` | Gmail service |
+| `web/index.html` | Web interface |
+| `web/styles.css` | Interface styling |
+| `web/app.js` | Frontend JavaScript |
+| `requirements.txt` | Python dependencies |
 
-Keep credentials on the backend. Do not expose private API keys in frontend JavaScript.
+---
 
-## 🚀 Development Roadmap
+## 🔐 Security
 
-- [x] JARVIS dashboard foundation
-- [x] FastAPI backend foundation
-- [x] Groq LLM integration
-- [x] Conversational AI interface
-- [x] Voice interaction controls
-- [ ] Reliable continuous voice listening
-- [ ] Advanced AI agent orchestration
-- [ ] Persistent long-term memory
-- [ ] Research with verifiable sources
-- [ ] Knowledge base and file workflows
-- [ ] Multi-step task planning
-- [ ] Browser and computer automation
-- [ ] Secure tool integrations
-- [ ] Automated testing and deployment
+- Keep API keys and credentials inside `.env`.
+- Never commit private credentials.
+- Protect database and user information.
+- Use `.gitignore` to exclude local and generated files.
 
-## 🔮 Future Vision
+---
 
-The goal is to evolve JARVIS into a full autonomous AI assistant that can:
+## 🔮 Future Development
 
-- Understand natural-language instructions.
-- Break complex requests into smaller tasks.
-- Coordinate specialized AI agents.
-- Research information and verify sources.
-- Work with files and knowledge sources.
-- Remember useful context with user control.
-- Automate approved browser and computer workflows.
-- Execute multi-step tasks with appropriate permissions.
+Potential areas for further development:
 
-## 🛡️ Security Considerations
-
-- Never commit API keys or passwords.
-- Keep environment variables in `.env`.
-- Validate user input on the backend.
-- Apply authentication and authorization before exposing sensitive functionality.
-- Require appropriate permissions before executing external actions.
-- Protect user files and private information.
-
-## 🤝 Contributing
-
-Suggestions, improvements, and contributions are welcome.
-
-1. Fork the repository.
-2. Create a feature branch.
-3. Make your changes.
-4. Test the application.
-5. Submit a pull request.
-
-## 📜 License
-
-No open-source license has been specified yet. All rights remain with the repository owner unless a license is added.
+- Advanced voice interaction.
+- Improved long-term memory.
+- More autonomous multi-agent workflows.
+- Advanced browser and computer automation.
+- Expanded research capabilities.
+- Better task planning and verification.
+- Improved web dashboard.
 
 ---
 
@@ -271,16 +262,24 @@ No open-source license has been specified yet. All rights remain with the reposi
 
 **Shubham Prajapati**
 
-AI/ML Engineer | Machine Learning | Generative AI
+AI / ML & Python Developer
 
 GitHub: [@prajapatishubham336](https://github.com/prajapatishubham336)
 
+Project Repository: [JARVIS – Full Autonomous AI Assistant](https://github.com/prajapatishubham336/JARVIS-Full-Autonomous-AI-Assistant)
+
 ---
 
-<div align="center">
+## 📜 License
 
-### ⭐ If you like this project, consider giving it a star!
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
-**JARVIS — Building the Future of Personal AI Assistants.**
+---
 
-</div>
+<p align="center">
+  <strong>Built with ❤️ by Shubham Prajapati</strong>
+</p>
+
+<p align="center">
+  🤖 JARVIS – Building an Intelligent AI Assistant
+</p>
